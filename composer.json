@@ -1,0 +1,18 @@
+{
+	"name": "derfjagged/strip-exif-gps-data",
+	"type": "mediawiki-extension",
+	"description": "Strips GPS information out of EXIF metadata of common image types.",
+	"homepage": "https://www.mediawiki.org/wiki/Extension:StripExifGPSData",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "Derf Jagged"
+		}
+	],
+	"require": {
+		"composer/installers": "^1.0.1 || ^2.0"
+	},
+	"extra": {
+		"installer-name": "StripExifGPSData"
+	}
+}
